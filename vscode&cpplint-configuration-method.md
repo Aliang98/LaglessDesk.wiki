@@ -1,6 +1,8 @@
 Using cpplint requires a python environment.   
 You can search for cpplint in the extended plug-in library of Visual Studio Code, and there is a Windows environment configuration tutorial in the plug-in.  
 
+## linux
+
 ## Windows
 Anaconda3 downloads:
 - [Official website](https://www.anaconda.com/download) 
